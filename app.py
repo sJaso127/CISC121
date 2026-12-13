@@ -41,6 +41,10 @@ class App:
         self.status = tk.Label(root, font=("TkDefaultFont", 11), justify="left")
         self.status.grid(row=2, column=0, columnspan=2, pady=8)
 
+        # A short reminder at the very bottom of the window
+        tk.Label(root, text="Population and Vaccinated apply after Reset.").grid(
+            row=3, column=0, columnspan=2, pady=(0, 8))
+
         # Create one slider for each setting: (parent, label, lowest, highest, start)
         self.population = self.slider(controls, "Population (on reset)", 50, 400, 200)
         self.vaccinated = self.slider(controls, "Vaccinated % (on reset)", 0, 95, 0)
